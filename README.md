@@ -1,5 +1,7 @@
 # 紫曜现场 · Violet Live
 
+[Codex 版 / Codex version](codex/dengziqi-violet-live/)
+
 **[下载宠物包 / Download ZIP](https://github.com/lgz987031/orca-violet-live-pet/releases/download/v1.0.0/violet-live-v1.0.0.zip)** · [English](#english) · [Releases](https://github.com/lgz987031/orca-violet-live-pet/releases)
 
 「邓紫棋 · 紫曜现场」是一款以电吉他演出为灵感的 Orca 桌面宠物。待机时脚下亮起紫蓝舞台光，奔跑时身后留下音符，起跳时星环展开，演奏时两侧亮起声浪。
