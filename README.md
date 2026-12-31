@@ -1,6 +1,15 @@
 # 紫曜现场 · Violet Live
 
-[Codex 版 / Codex version](codex/dengziqi-violet-live/)
+## 选择版本 / Choose a version
+
+| 版本 | 适用应用 | 入口 |
+| --- | --- | --- |
+| Codex 版 | ChatGPT / Codex | [文件与安装说明](codex/dengziqi-violet-live/) |
+| Orca 版 | Orca | [下载与安装说明](orca/) |
+
+两版使用各自的宠物包，请按应用选择对应版本。
+
+## Orca 版 / Orca version
 
 **[下载宠物包 / Download ZIP](https://github.com/lgz987031/orca-violet-live-pet/releases/download/v1.0.0/violet-live-v1.0.0.zip)** · [English](#english) · [Releases](https://github.com/lgz987031/orca-violet-live-pet/releases)
 
